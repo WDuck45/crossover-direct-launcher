@@ -1,0 +1,15 @@
+{
+  "bottles_dir": "~/Library/Application Support/CrossOver/Bottles",
+  "default_bottle": "Default",
+  "mappings": {
+    "example-game.exe": "Default",
+    "/Users/macos/Games/Example/game.exe": {
+      "bottle": "CustomGameBottle",
+      "env": {
+        "WINEDEBUG": "-all",
+        "MTL_HUD_ENABLED": "0"
+      },
+      "args": []
+    }
+  }
+}
